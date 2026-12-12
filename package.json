@@ -1,0 +1,19 @@
+{
+  "name": "evanparizot-website",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Personal website of Evan Parizot, served at https://evan.parizot.dev",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check"
+  },
+  "dependencies": {
+    "astro": "7.4.13"
+  },
+  "engines": {
+    "node": ">=22.23.4"
+  }
+}

@@ -1,0 +1,91 @@
+---
+import Base from "../layouts/Base.astro";
+import { profile, experience, education, certifications } from "../data/profile";
+---
+
+<Base title="About">
+  <h1>About</h1>
+  <p>{profile.intro}</p>
+
+  <h2>Experience</h2>
+  <ol class="timeline">
+    {
+      experience.map((job) => (
+        <li>
+          <h3>
+            <a href={job.url}>{job.company}</a>
+          </h3>
+          <p class="muted">{job.location}</p>
+          <ul>
+            {job.positions.map((title) => (
+              <li>{title}</li>
+            ))}
+          </ul>
+        </li>
+      ))
+    }
+  </ol>
+
+  <h2>Education</h2>
+  {
+    education.map((e) => (
+      <p>
+        <strong>{e.school}</strong>
+        <br />
+        <span class="muted">
+          {e.degree}, {e.year}
+        </span>
+      </p>
+    ))
+  }
+
+  <h2>Certifications</h2>
+  <ul>
+    {
+      certifications.map((c) => (
+        <li>
+          {c.name} <span class="muted">({c.issued})</span>
+        </li>
+      ))
+    }
+  </ul>
+</Base>
+
+<style>
+  h1 {
+    margin-top: 2.5rem;
+  }
+  .timeline {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    border-left: 2px solid var(--border);
+  }
+  .timeline > li {
+    position: relative;
+    padding: 0 0 1.5rem 1.25rem;
+  }
+  .timeline > li::before {
+    content: "";
+    position: absolute;
+    left: -7px;
+    top: 0.45rem;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--accent);
+    border: 2px solid var(--bg);
+  }
+  .timeline h3 a {
+    color: var(--text);
+    text-decoration: none;
+  }
+  .timeline p {
+    margin: 0.1rem 0 0.25rem;
+    font-size: 0.92rem;
+  }
+  .timeline ul {
+    margin: 0;
+    padding-left: 1.1rem;
+  }
+</style>
