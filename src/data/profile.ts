@@ -3,10 +3,12 @@
 
 export const profile = {
   name: "Evan Parizot",
-  title: "Software Engineer",
+  title: "Senior Software Development Engineer",
   location: "Detroit, Michigan",
   photo: "/images/profile.jpg",
-  // Original text from the old site (2022).
+  // First paragraph on the home page.
+  summary: "Currently doing software development at Amazon.",
+  // First paragraph on the About page (original text from the old site, 2022).
   intro:
     "Originally from Houston, Texas, I currently reside in the Detroit, Michigan area. " +
     "I do software development at Amazon.",
