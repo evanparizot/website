@@ -7,7 +7,7 @@ title: "Catan"
 description: "A custom laser-cut Settlers of Catan board."
 order: 3
 tags: ["laser cutting", "software"]
-cover: ./cover.jpg
+cover: ./photos/24.jpg
 coverAlt: "Catan"
 links:
   - name: GitHub

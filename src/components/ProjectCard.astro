@@ -14,7 +14,7 @@ const href = `/projects/${project.id}/`;
   <a href={href} class="cover" tabindex="-1" aria-hidden="true">
     {
       cover ? (
-        <Image src={cover} alt={coverAlt ?? ""} widths={[320, 640]} sizes="(max-width: 30rem) 100vw, 15rem" />
+        <Image src={cover} alt={coverAlt ?? ""} widths={[320, 640, 960]} sizes="(max-width: 30rem) 100vw, 15rem" />
       ) : (
         <div class="placeholder">{title.charAt(0)}</div>
       )

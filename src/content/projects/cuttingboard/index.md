@@ -7,7 +7,7 @@ title: "Cutting Board"
 description: "A 3D end-grain cutting board in cherry, walnut and maple."
 order: 7
 tags: ["woodworking"]
-cover: ./cover.jpg
+cover: ./photos/04.jpg
 coverAlt: "Cutting Board"
 ---
 

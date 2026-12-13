@@ -7,7 +7,7 @@ title: "Topographic Map"
 description: "A laser-cut topographic map of Austin, Texas, built from public GIS data."
 order: 4
 tags: ["laser cutting"]
-cover: ./cover.jpg
+cover: ./photos/04.jpg
 coverAlt: "Topographic Map"
 ---
 

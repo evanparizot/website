@@ -7,7 +7,7 @@ title: "Piano Coat Rack"
 description: "A 'piano' coat rack in solid maple."
 order: 9
 tags: ["woodworking"]
-cover: ./cover.jpg
+cover: ./photos/21.jpg
 coverAlt: "Piano Coat Rack"
 ---
 

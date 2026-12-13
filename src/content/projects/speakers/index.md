@@ -7,7 +7,7 @@ title: "JBL Speakers"
 description: "Restored vintage JBL L26 Century speakers."
 order: 6
 tags: ["restoration"]
-cover: ./cover.jpg
+cover: ./photos/12.jpg
 coverAlt: "JBL Speakers"
 ---
 

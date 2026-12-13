@@ -7,7 +7,7 @@ title: "Picture Frames"
 description: "Custom frames for artwork by Tim Doyle."
 order: 11
 tags: ["woodworking"]
-cover: ./cover.jpg
+cover: ./photos/01.jpg
 coverAlt: "Picture Frames"
 ---
 

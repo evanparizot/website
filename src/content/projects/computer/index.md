@@ -7,7 +7,7 @@ title: "Custom PC"
 description: "A hardline water-cooled computer."
 order: 5
 tags: ["hardware"]
-cover: ./cover.jpg
+cover: ./photos/06.jpg
 coverAlt: "Custom PC"
 ---
 

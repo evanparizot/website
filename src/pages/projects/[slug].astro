@@ -45,7 +45,7 @@ const photos = await Promise.all(
         class="hero"
         src={cover}
         alt={coverAlt ?? title}
-        widths={[480, 800, 1200]}
+        widths={[480, 800, 1200, 1600]}
         sizes="(max-width: 46rem) 100vw, 46rem"
         loading="eager"
       />
@@ -104,11 +104,15 @@ const photos = await Promise.all(
     background: var(--accent-soft);
     color: var(--accent);
   }
+  /* Landscape photos fill the column; portrait ones are capped in height and centered. */
   .hero {
-    width: 100%;
+    display: block;
+    width: auto;
+    max-width: 100%;
     height: auto;
+    max-height: 34rem;
+    margin: 0 auto 1.5rem;
     border-radius: var(--radius);
-    margin-bottom: 1.5rem;
   }
   .writeup :global(img) {
     width: 100%;

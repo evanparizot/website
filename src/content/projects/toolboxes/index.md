@@ -7,7 +7,7 @@ title: "Toolboxes"
 description: "Japanese-style toolboxes in walnut, maple and cherry."
 order: 8
 tags: ["woodworking"]
-cover: ./cover.jpg
+cover: ./photos/03.jpg
 coverAlt: "Toolboxes"
 ---
 
