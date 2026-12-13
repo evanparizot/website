@@ -2,9 +2,9 @@
 import Base from "../layouts/Base.astro";
 import ProjectCard from "../components/ProjectCard.astro";
 import { profile } from "../data/profile";
-import { projects } from "../data/projects";
+import { getCollection } from "astro:content";
 
-const featured = projects.slice(0, 3);
+const featured = (await getCollection("projects")).sort((a, b) => a.data.order - b.data.order).slice(0, 3);
 ---
 
 <Base>

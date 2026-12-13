@@ -4,10 +4,15 @@ Personal website, served at **https://evan.parizot.dev**. Built with [Astro](htt
 
 ## Editing
 
-Content lives in two files:
-
 - `src/data/profile.ts`: intro, links, experience, education, certifications
-- `src/data/projects.ts`: the projects grid (images in `public/images/projects/`)
+- `src/content/projects/<slug>/`: one folder per project
+  - `index.md`: title, description, order, tags, links (frontmatter) and the write-up (Markdown)
+  - `cover.jpg`: card and page header image (optional)
+  - `photos/`: the gallery, shown in filename order (`01.jpg`, `02.jpg`, ...)
+
+  A new project is a new folder; it gets a page at `/projects/<slug>/` and a card on the
+  projects page automatically. Photos are resized and converted to WebP at build time, so
+  commit reasonably sized originals (about 2000 px on the long edge).
 
 Pages are in `src/pages/`, shared layout in `src/layouts/Base.astro`.
 

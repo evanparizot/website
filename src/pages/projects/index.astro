@@ -1,7 +1,9 @@
 ---
-import Base from "../layouts/Base.astro";
-import ProjectCard from "../components/ProjectCard.astro";
-import { projects } from "../data/projects";
+import { getCollection } from "astro:content";
+import Base from "../../layouts/Base.astro";
+import ProjectCard from "../../components/ProjectCard.astro";
+
+const projects = (await getCollection("projects")).sort((a, b) => a.data.order - b.data.order);
 ---
 
 <Base title="Projects" description="Things Evan Parizot has built: software, electronics and woodworking.">
