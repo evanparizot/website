@@ -34,6 +34,12 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600&display=swap"
     />
+    <!-- Cloudflare Web Analytics (cookieless). is:inline keeps Astro from bundling it. -->
+    <script
+      is:inline
+      type="module"
+      src="https://static.cloudflareinsights.com/beacon.min.js"
+      data-cf-beacon='{"token": "ce6f3390183c4ceb95bb1b794926838a"}'></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
